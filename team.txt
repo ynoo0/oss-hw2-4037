@@ -1,3 +1,3 @@
 project: oss-hw2-4037
 owner: kangjeongyeon
-status: draft
+status: main-kangjeongyeon
